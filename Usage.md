@@ -7,6 +7,10 @@ $ cd /path/to/workspace/
 $ git clone http://github.com/CVH95/Shangai/
 ```
 
+## Simulation
+
+## Physical robot
+
 ### Connecting to the robot:
 ### Sending the controller into the robot:
 ### Build & compile the controller:
