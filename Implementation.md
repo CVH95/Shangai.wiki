@@ -1,1 +1,5 @@
 # Implementation
+
+## Simulation
+
+## Physical robot
