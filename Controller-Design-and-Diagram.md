@@ -14,7 +14,7 @@ The different gaits are obtained by varying the **phase** between the legs, thus
 
 Bio-inspired locomotion control design. MNC corresponds to the CPG-based open-loop control, which retrieves omnidirectional walking with multiple gaits (leg motion pattern). Basic schema of a modular controller:
 
-The modular controller has 5 controlling inputs. Basic robot commands in terms of the inputs:
+The modular controller has 5 controlling inputs. The first input **i1**, is the all-joint inhibition. Input **i2** controls the inhibition of FTi joints (knee, 3rd-joint in the leg). Input **i3**, directed into the PSN network, control the sideways (right and left) walking behavior. Finally, inputs **i4** and **i5**, the ones going into the VRN networks, are used to control the turning, forward and backward walking behaviors. Basic robot commands in terms of the inputs:
 
 |Action    |i1    |i2    |i3    |i4    |i5    |
 |----------|:----:|:----:|:----:|:----:|:----:|
