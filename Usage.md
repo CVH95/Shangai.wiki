@@ -51,8 +51,3 @@ $ ssh root@<robot-ip>
 ```
 
 Or type its IP into a browser to open LocoKit's web interface.
-
-### Sending the controller into the robot:
-### Build & compile the controller:
-### Running the controller:
-### Command Line interface:
