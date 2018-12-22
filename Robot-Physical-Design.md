@@ -1,5 +1,3 @@
 # Robot Physical Design
 
-## Components
-
-## Assembly
+![robot](https://github.com/CVH95/Shangai/blob/master/other/figs/robot.png)
