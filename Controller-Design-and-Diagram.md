@@ -23,5 +23,10 @@ The modular controller has 5 controlling inputs. The first input **i1**, is the 
 |Turn right|0     |1     |0     |-1    |1     |
 |Turn left |0     |1     |0     |1     |-1    |
 
+![modular controller](https://github.com/CVH95/Shangai/blob/master/other/diagrams/modular.png)
 
 #### 3.2.2. Learning and Memory Controller:
+
+The overall schema of the control + memory learning process of a bio-inspired walking robot. This part is not implemented in the project.
+
+![memory and learning](https://github.com/CVH95/Shangai/blob/master/other/diagrams/general.png)
